@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotush Group</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #606060;
+            background-image: url(toy-story-4-4k-k7.jpg);
+            linear-gradient(135deg, lightblue, violet);
+            background-size: cover;
+            background-position: right buttom, center;
+            background-repeat: no-repeat, no-repeat;
+            min-height: 30px;
+        }
+        .container {
+            background-color: blur;
+            width: 94%;
+            max-width: 1100px;
+            min-height: 380px;
+            margin: 50px auto;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            border: 5px solid #502e16;
+            border-radius: 30px;
+        }
+        .anggota {
+            flex: 1;
+        }
+        .anggota h1 {
+            font-size: 26px;
+            margin-bottom: 28px;
+            color: #111;
+        }
+        .anggota ol {
+            padding-left: 20px;
+            font-size: 15px;
+            line-height: 2;
+            color: ;
+        }
+        .login {
+            width: 280px;
+            border: 3px solid #502e16;
+            border-radius: 22px;
+            padding: 20px;
+            flex-shrink: 0;
+        }
+        .login-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 40%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+        .login-header h2 {
+            font-size: 20px;
+            margin: 0;
+        }
+        .login input {
+            width: 100%;
+            height: 35px;
+            padding: 8px;
+            margin-bottom: 22px;
+            border: 2px solid #999;
+            font-size: 12px;
+            border-radius: 10px;
+        }
+        .login button {
+            width: 100%;
+            height: 30px;
+            background-color: white;
+            border: 1px solid #555;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .login button:hover {
+            background-color: #eeeeee;
+        }
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 25px;
+            }
+            .login {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body> 
+    <div class="container">
+        <div class="anggota">
+            <h1>Lotush Group</h1>
+            <ol>
+                <b>
+                <li>0108633258- Danica Eliana Shabhit Ihsaniyah</li>
+                <li>0103942433- Fasya Aprilia Hafiztha</li>
+                <li>0104783402- Sovi Setya Ningsih</li>
+                <li>0111528817- Rori Clara Valenta</li>
+                </b>
+            </ol>
+        </div>
+        <div class="login">
+            <div class="login-header">
+                <img src="logosmk.png" class="logo" alt="...">
+                <h2>SMK ALTAN</h2>
+            </div>
+            <form onsubmit="masuk(event)">
+                <input
+                    style="background-color: pink;"
+                    type="text"
+                    placeholder="username"
+                    required>
+                <input
+                    style="background-color: rgb(137, 188, 236);"
+                    type="password"
+                    placeholder="password"
+                    required>
+                <button type="submit" style="background-color: rgb(247, 177, 123);">login</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        function masuk(event) {
+            event.preventDefault();
+            alert("Tombol Masuk berhasil diklik!");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>    
+    <style>
+        img{
+            width: 55px;
+            height: 55px;
+            border-radius:4px;
+            font-size: 12px;  
+        }
+        login-header h2 {
+            font-size: 20px;
+            margin: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 20px;
+            background-image: url(ro.jpg);
+            linear-gradient(135deg, lightblue, violet);
+            background-size: cover;
+            background-position: right buttom, center;
+            background-repeat: no-repeat, no-repeat;
+            min-height: 30px;
+        }
+        .card-utama {
+            max-width: 600px;
+            margin: auto;
+            padding: 15px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000015;
+        }
+        .container-card {
+            display: grid;
+            grid-template-columns: repeat(4, 250px);
+            gap: 60px;
+            justify-content: center;
+        }
+        .card-produk {
+            border: 2px solid #c39563;
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+        }
+        .card-produk img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        .data-produk {
+            padding: 12px;
+        }
+        .data-produk button{
+            margin: 5px;
+        }
+        .data-produk h3 {
+            font-size: 16px;
+            margin: 0 0 8px;
+        }
+        .data-produk p {
+            font-size: 13px;
+            color: #64748b;
+            margin: 5px 0;
+        }
+        .harga {
+            color: #2563eb !important;
+            font-weight: bold;
+        }
+        @media (max-width: 600px) {
+        .container-card {
+            grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #f8f9fa;
+        }
+        .logo img {
+            height: 70px;
+            width: 70px;
+            object-fit: contain;
+            margin: ;
+        }
+        button {
+            border-radius: 40px;
+            width: 100PX; 
+            height: 30px;
+        }
+        b {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="logo">
+         <img src="logosmk.png" class="logo" alt="...">
+         <img src="kk.png" class="logo" alt="...">
+         <img src="logo-merdeka-belajar.png" class="logo" alt="...">
+        </div>
+    </center>
+    <br>
+        <b align="center" style="font-size: 50px;">Lotush <p align="center" style="font-size: 30px;" >Group</p></b>
+        <p align="center"><b>“Bukan tentang siapa yang paling hebat, tetapi tentang bagaimana kita saling bekerja sama.”</b></p>
+        <div class="container-card">
+            <div class="card-produk"> 
+                <img src="ka.jpg".jpg"
+                     alt="Foto Produk 1">
+                <div class="data-produk">
+                    <h3 align="center">Danica Eliana Shabhit.I</h3>
+                    <p align="center">Nisn-0108633258</p>
+                    <p align="center">Jabatan Grup: Jaringan</p>
+                    <a href="https://ww.instragram.com/eliannaaasabit"><button type="submit" style="background-color: pink;">instragram</button></a><a href="https://ww.me/082313059665"><button type="submit" style="background-color:rgb(157, 207, 249);">whatsapp</button></a>
+                </div>
+            </div>
+            <div class="card-produk">
+                <img src="april.png"
+                     alt="Foto Produk 2">
+                <div class="data-produk">
+                    <h3 align="center">Fasya Aprilia Hafizta</h3>
+                    <p align="center">Nisn-0103942433</p>
+                    <p align="center">Jabatan Grup: Sistem Analis</p>
+                    <a href="https://ww.instragram.com/sy4_pril"><button type="submit" style="background-color: pink;">instragram</button></a><a href="https://ww.me/081330505266"><button type="submit" style="background-color:rgb(157, 207, 249) ;">whatsapp</button></a>
+                </div>
+            </div>
+            <div class="card-produk">
+                <img src="pi.jpg"
+                     alt="Foto Produk 3">
+                <div class="data-produk">
+                    <h3 align="center">Sofi Setya Ningsih</h3>
+                    <p align="center">Nisn-0104783402</p>
+                    <p align="center">Jabatan Grup: Coding</p>
+                    <a href="https://ww.instragram.com/piianajal21"><button type="submit" style="background-color: pink;">instragram</button></a><a href="https://ww.me/081997724025"><button type="submit" style="background-color: rgb(157, 207, 249);">whatsapp</button></a>
+                </div>
+            </div>
+            <div class="card-produk">
+                <img src="craraa.jpg"
+                     alt="Foto Produk 4">
+                <div class="data-produk">
+                    <h3 align="center">Rori Clara Valenta</h3>
+                    <p align="center">Nisn-0111528817</p>
+                    <p align="center">Jabatan Grup: Coding</p>
+                    <a href="https://ww.instragram.com/crar4"><button type="submit" style="background-color: pink;">instragram</button></a><a href="https://ww.me/082325088968"><button type="submit" style="background-color: rgb(157, 207, 249);">whatsapp</button></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <p align="right"><button style="background-color: rgb(227, 178, 141);">Kembali</button>
+</body>
+</html>
